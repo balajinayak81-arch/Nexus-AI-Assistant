@@ -1,0 +1,7 @@
+{
+  "name": "Nexus AI Assistant",
+  "description": "A next-generation AI assistant featuring real-time voice conversations (Live API) and multimodal text chat powered by Gemini 2.5.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
